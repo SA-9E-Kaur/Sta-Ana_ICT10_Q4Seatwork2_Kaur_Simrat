@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Classmates</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3ede3;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 60%;
+            margin: auto;
+            background: #fffaf3;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+            border: 1px solid #e6d8c3;
+        }
+
+        h1 {
+            text-align: center;
+            color: #5c4a3d;
+        }
+
+        h2 {
+            color: #6b5747;
+            margin-top: 25px;
+            border-bottom: 1px solid #e6d8c3;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 6px 0;
+            border: 1px solid #d6c6b2;
+            border-radius: 6px;
+            background: #fffdf9;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            margin-top: 10px;
+            background: #a67c52;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .card {
+            background: #f7efe3;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #e6d8c3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>My Classmates</h1>
+
+    <h2>Add New Classmate</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="text" id="section" placeholder="Enter Section">
+    <input type="text" id="subject" placeholder="Favorite Subject">
+
+    <button py-click="add_classmate">Add Classmate</button>
+
+    <h2>Classmate List</h2>
+    <div id="output"></div>
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
